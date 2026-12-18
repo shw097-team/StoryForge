@@ -1,0 +1,20 @@
+{
+ "version": "0.1.0",
+ "date": "2026-12-18",
+ "status": "baseline-pending-full-run",
+ "arm_N": {
+  "tasks": {},
+  "cost": null
+ },
+ "arm_S": {
+  "tasks": {
+   "岳家軍V1.1->V2.0": "audit blocking 0"
+  },
+  "cost": null
+ },
+ "win_rate": null,
+ "verifier_pass": true,
+ "trigger_recall": null,
+ "qmd_recall3": null,
+ "notes": "Full paired run pending; do not claim superiority until measured."
+}

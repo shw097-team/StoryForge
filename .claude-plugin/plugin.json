@@ -1,9 +1,17 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "storyforge-profile",
-  "version": "0.1.0",
-  "description": "StoryForge PROFILE: router + CEF / Reader Promise / EvalOps skills for professional story, novel and script production with fail-closed gates. Internal codename; rename before commercial release.",
-  "author": { "name": "StoryForge Owner" },
-  "skills": ["skills/storyforge-router", "skills/storyforge-cef", "skills/storyforge-promise", "skills/storyforge-evalops"],
-  "license": "SEE LICENSE"
+ "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+ "name": "storyforge-profile",
+ "version": "0.2.0",
+ "description": "StoryForge PROFILE: router + CEF / Reader Promise / EvalOps skills for professional story, novel and script production with fail-closed gates. Internal codename; rename before commercial release.",
+ "author": {
+  "name": "StoryForge Owner"
+ },
+ "skills": [
+  "skills/storyforge-router",
+  "skills/storyforge-cef",
+  "skills/storyforge-promise",
+  "skills/storyforge-evalops",
+  "skills/storyforge-eval"
+ ],
+ "license": "SEE LICENSE"
 }
