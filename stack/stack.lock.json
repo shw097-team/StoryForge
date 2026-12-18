@@ -1,1 +1,100 @@
-{"note":"pin 欄位為整合時填入的 commit/tag；null=尚未整合，整合前回 repo 核實授權與版本並存授權快照。星數為 2026-12-18 第三方讀數。","schema":1,"updated":"2026-12-18","wheels":[{"domain":"F-03 執行層","integration":"fork-pin","license":"MIT","name":"oh-story","pin":null,"risk":"上游迭代快；掃榜 cookie 隔離帳號；品質未 bake-off","stars_approx":9514},{"domain":"F-09 短劇","integration":"fork-pin","license":"MIT","name":"drama-skills","pin":null,"risk":"付費生成 API 成本；與 oh-story 檔案交接","stars_approx":5900},{"domain":"T-02 檢索","integration":"deploy","license":"MIT","name":"qmd","pin":null,"risk":"中文 BM25 修復未證；索引分區 breaking；MCP localhost 綁定","version_seen":"2.9.0"},{"domain":"T-03 評估 runner","integration":"deploy-pin","license":"MIT","name":"promptfoo","pin":null,"risk":"breaking 常態；升級比對基線","version_seen":"0.128.0"},{"domain":"T-03 評估備選","integration":"deploy","license":"Apache-2.0","name":"deepeval","pin":null,"risk":"judge 效度自家校準"},{"domain":"F-09 有聲","integration":"deploy","license":"Apache-2.0","name":"cosyvoice","pin":null,"risk":"需 GPU；商用核權重"},{"domain":"F-09 角色音色","integration":"deploy","license":"MIT (weights unverified)","name":"gpt-sovits","pin":null,"risk":"權重授權待核"},{"domain":"F-10 AI 揭露","integration":"deploy","license":"unverified","name":"c2patool","pin":null,"risk":"純文字不適用；cert 成本","version_seen":"0.29.0"},{"domain":"F-10 近重複自查","integration":"reference-algorithm","license":"Apache-2.0","name":"text-dedup","pin":null,"risk":"維護趨緩 pin commit"},{"domain":"設計參考","integration":"reference-only","license":"AGPL-3.0","name":"inkos","pin":null,"risk":"不嵌入；穩定性未解"},{"domain":"設計參考","integration":"reference-only","license":"GPL-3.0","name":"webnovel-writer","pin":null,"risk":"不嵌入"}]}
+{
+ "note": "P1 toolchain installed 2026-12-18 VM: promptfoo0.128.0, oh-story/drama-skills cloned+audited (no binaries; curl|sh only in install docs), QMD reused, edge-tts cloud TTS. GPU tools rejected per owner.",
+ "schema": 1,
+ "updated": "2026-12-18",
+ "wheels": [
+  {
+   "domain": "F-03 執行層",
+   "integration": "fork-pin",
+   "license": "MIT",
+   "name": "oh-story",
+   "pin": "e8899cb6a552d985b551452fe7aa645cd70ebd54",
+   "risk": "上游迭代快；掃榜 cookie 隔離帳號；品質未 bake-off",
+   "stars_approx": 9514
+  },
+  {
+   "domain": "F-09 短劇",
+   "integration": "fork-pin",
+   "license": "MIT",
+   "name": "drama-skills",
+   "pin": "9b25bffe7b40afc7b6f166fc6732cb63b7785ee1",
+   "risk": "付費生成 API 成本；與 oh-story 檔案交接",
+   "stars_approx": 5900
+  },
+  {
+   "domain": "T-02 檢索",
+   "integration": "deploy",
+   "license": "MIT",
+   "name": "qmd",
+   "pin": "2.9.0 (ckrs-toolchain existing)",
+   "risk": "中文 BM25 修復未證；索引分區 breaking；MCP localhost 綁定",
+   "version_seen": "2.9.0"
+  },
+  {
+   "domain": "T-03 評估 runner",
+   "integration": "deploy-pin",
+   "license": "MIT",
+   "name": "promptfoo",
+   "pin": "0.128.0",
+   "risk": "breaking 常態；升級比對基線",
+   "version_seen": "0.128.0"
+  },
+  {
+   "domain": "T-03 評估備選",
+   "integration": "deploy",
+   "license": "Apache-2.0",
+   "name": "deepeval",
+   "pin": null,
+   "risk": "judge 效度自家校準"
+  },
+  {
+   "domain": "F-09 有聲",
+   "integration": "cloud-free-alternative",
+   "license": "Apache-2.0",
+   "name": "cosyvoice",
+   "pin": null,
+   "risk": "需 GPU；商用核權重；本地GPU弱不採用，改雲端免費 edge-tts（已裝7.4.2）/HF Spaces"
+  },
+  {
+   "domain": "F-09 角色音色",
+   "integration": "cloud-free-alternative",
+   "license": "MIT (weights unverified)",
+   "name": "gpt-sovits",
+   "pin": null,
+   "risk": "權重授權待核；本地GPU弱不採用，改雲端免費 edge-tts（已裝7.4.2）/HF Spaces"
+  },
+  {
+   "domain": "F-10 AI 揭露",
+   "integration": "deploy",
+   "license": "unverified",
+   "name": "c2patool",
+   "pin": null,
+   "risk": "純文字不適用；cert 成本",
+   "version_seen": "0.29.0"
+  },
+  {
+   "domain": "F-10 近重複自查",
+   "integration": "reference-algorithm",
+   "license": "Apache-2.0",
+   "name": "text-dedup",
+   "pin": null,
+   "risk": "維護趨緩 pin commit"
+  },
+  {
+   "domain": "設計參考",
+   "integration": "reference-only",
+   "license": "AGPL-3.0",
+   "name": "inkos",
+   "pin": null,
+   "risk": "不嵌入；穩定性未解"
+  },
+  {
+   "domain": "設計參考",
+   "integration": "reference-only",
+   "license": "GPL-3.0",
+   "name": "webnovel-writer",
+   "pin": null,
+   "risk": "不嵌入"
+  }
+ ]
+}
