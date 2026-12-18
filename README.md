@@ -1,26 +1,34 @@
-# StoryForge PROFILE（內部代號，v0.1.0）
+# StoryForge PROFILE v0.3.0（主用版）
 
-可複用的故事／小說／劇本生產 PROFILE：依用戶創意、指示、需求與參考資料，經 CEF 內容胚胎篩選、Reader Promise 承諾檢查、EvalOps 評估閘門，產出具商業價值、專業規格的故事、小說、劇本。治理先行、fail-closed、作者保有最終控制權。
+> 內部代號 StoryForge；公開/商業發布前須改名（美國商標 7382658/8128380 與 storyforge.page 已存在，台灣商標未查）。本 repo 為 Owner 授權的公開參照版，LICENSE 見檔案，商業授權待 Owner 定案。
+
+依用戶創意、指示與參考資料，產出具商業價值、專業規格的故事／小說／劇本。可複用 PROFILE，含完整 SKILLS、SKILLS-PLUGIN、STACK。
 
 ## 快速開始
-1. 將 `skills/` 下四個 skill 掛載至支援 Agent Skills 的宿主（router 自動路由，或直接呼叫聚焦 skill）。
+1. 將 `skills/` 五個 skill 掛載至支援 Agent Skills 的宿主（router 自動路由，或直接呼叫聚焦 skill）。
 2. 給出創意／題材／參考資料，router 分流至正典、回測、生產或短劇路徑。
 3. 產出須過責任編輯 Human Gate 與 EvalOps 閘門才發布；未過閘門退回修補，不假裝通過。
-執行層預計借用 oh-story／drama-skills（MIT，整合時 fork pin 版，尚未整合；未裝執行層時以宿主原生產文+本 profile 閘門 fallback），檢索 QMD，評估 promptfoo；見 `stack/STACK.md`。
+
+## Skills
+| Skill | 用途 |
+|---|---|
+| storyforge-router | 薄路由：意圖分流、檢索層級、閘門 |
+| storyforge-cef | 概念篩選：六段裁決、90/10、WCS |
+| storyforge-promise | Reader Promise：可測承諾、Opening Contract |
+| storyforge-evalops | 一致性/連戲帳/修補回歸閘門 |
+| storyforge-eval | 真實表現實測：paired on/off、盲評、基線帳本 |
+
+## STACK（借輪子，不重造）
+執行層 oh-story／drama-skills（MIT，fork pin）、檢索 QMD、評估 promptfoo、雲端免費 TTS edge-tts（本地 GPU 弱，不裝本地 GPU 工具）。詳見 `stack/STACK.md` 與 `stack/stack.lock.json`。inkos／webnovel-writer 僅設計參考（AGPL/GPL 不嵌入）。
+
+## 實測基線（誠實標）
+同題劇本重構盲評：v0.1 平局 85.0 vs 原生 85.5 → **v0.3.0 88.5 vs 原生 84.0**（單任務，成本約 3× 原生）。12 任務集、trigger、中文檢索、市場層未測，不泛化。見 `docs/09-three-way-appraisal.md`、`evals/baseline/`。
 
 ## 結構
-- `skills/` router＋skill-cef＋skill-promise-structure＋skill-evalops
-- `profile/` PROFILE 組裝定義；`stack/` 外部整合清單；`templates/` 產出模板
-- `ambp/` PA-ASES 藍圖四 PACK＋dag.tsv；`docs/` 意圖／全域／復用三份研究報告
-- `plugin.json`＋`.claude-plugin/plugin.json` 雙 manifest 打包；`tests/`、`evals/` 驗證；`audit/` 審查收據
+`profile/` 總綱｜`skills/` 五 skill｜`plugin.json`+`.claude-plugin/` 雙 manifest｜`stack/` 工具鏈鎖版｜`templates/` 狀態 schema/輸出規格｜`evals/` verifier/基線/任務集｜`references/` L1 索引/詞彙｜`ambp/` 藍圖包｜`docs/` 意圖/全域/復用/實測/升級報告｜`audit/` 審查收據｜`tests/` 迴歸測試
 
-## 邊界與警示
-- **商標**：StoryForge 為內部代號，美國已有同名商標註冊（7382658、8128380）且有同名付費產品；公開／商業發布前必須改名並做台灣＋美國商標檢索。
-- profile 是組裝層，非自造 runtime 平台；能力成熟度最高 L2，指標效度待回測證明，不宣稱已驗證。
-- AGPL/GPL/NC 元件僅設計參考、不嵌入；借用件逐項 pin 版並審查供應鏈。
-
-## 授權
-All rights reserved，公開參照不授權商用，待 Owner 定版，見 `LICENSE`。第三方元件依其原授權。
-
-## 證據
-意圖總表、全域總表、原生復用報告見 `docs/`；審查與自驗收收據見 `audit/`（TEST_ENV_ONLY）。
+## 驗證
+```bash
+python -m pytest tests/ -q
+python evals/verifier.py <產出.md> '<spec json>'
+```
