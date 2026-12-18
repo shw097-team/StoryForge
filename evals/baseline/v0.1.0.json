@@ -1,20 +1,28 @@
 {
  "version": "0.1.0",
  "date": "2026-12-18",
- "status": "baseline-pending-full-run",
+ "status": "baseline-1task-tie",
  "arm_N": {
-  "tasks": {},
+  "tasks": {
+   "岳家軍劇本重構": {
+    "judge_avg": 85.5,
+    "verifier": "pass"
+   }
+  },
   "cost": null
  },
  "arm_S": {
   "tasks": {
-   "岳家軍V1.1->V2.0": "audit blocking 0"
+   "岳家軍劇本重構": {
+    "judge_avg": 85.0,
+    "verifier": "pass"
+   }
   },
   "cost": null
  },
- "win_rate": null,
+ "win_rate": 0.0,
  "verifier_pass": true,
  "trigger_recall": null,
  "qmd_recall3": null,
- "notes": "Full paired run pending; do not claim superiority until measured."
+ "notes": "Tie-band平局，未勝原生；12任務全跑待續。副將復活bug已修。"
 }
