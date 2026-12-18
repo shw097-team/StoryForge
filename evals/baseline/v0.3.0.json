@@ -1,0 +1,28 @@
+{
+ "version": "0.3.0",
+ "date": "2026-12-18",
+ "status": "baseline-1task-win",
+ "arm_N": {
+  "tasks": {
+   "岳家軍劇本重構": {
+    "judge_avg": 84.0,
+    "verifier": "pass"
+   }
+  },
+  "cost": null
+ },
+ "arm_S": {
+  "tasks": {
+   "岳家軍劇本重構": {
+    "judge_avg": 88.5,
+    "verifier": "pass"
+   }
+  },
+  "cost": "~3x native wall-clock est"
+ },
+ "win_rate": 1.0,
+ "verifier_pass": true,
+ "trigger_recall": null,
+ "qmd_recall3": null,
+ "notes": "v0.3 beats v0.1 baseline 85.0 and native 84.0 on 1 task, diff4.5>tie-band. Single-task, 12-task run still required before generalizing."
+}

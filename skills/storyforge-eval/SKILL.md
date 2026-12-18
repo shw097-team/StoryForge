@@ -23,3 +23,4 @@ description: Measure StoryForge+toolchain vs native real performance before/afte
 ## 門檻
 通過：盲評勝率≥60%、verifier不劣、成本≤5x、trigger達標。平局：降級治理庫。停損：負效應≥1/3或成本>5x。
 商業價值不以評分冒充，須市場層（留存/完播/榜單）另測。
+- 盲評稿須剝檔頭/來源字樣後再匿名（v0.3）。
