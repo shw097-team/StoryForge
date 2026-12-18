@@ -1,0 +1,17 @@
+# SKELETON — 最小可跑骨架，未 materialize provider 前不作 required check
+# 用法：pin 版 promptfoo 後以 deterministic provider 跑 smoke；judge 須異廠聚合約11次、位置隨機，單次分數禁過門檻。
+description: StoryForge eval smoke（SKELETON）
+prompts:
+  - "檢查以下章節與設定的一致性，列出矛盾：{{chapter}}"
+providers:
+  - id: echo   # deterministic placeholder，換真 provider 前僅驗管線
+tests:
+  - vars: {chapter: "範例章節文本"}
+    assert:
+      - type: contains
+        value: "矛盾"
+  - vars: {chapter: "主角左手持劍（設定為右手）"}
+    assert:
+      - type: llm-rubric
+        value: "指出左右手矛盾且引用證據句"
+        # judge 聚合協定見 skill-evalops；此處僅骨架

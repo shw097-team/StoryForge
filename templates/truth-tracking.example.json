@@ -1,0 +1,37 @@
+{
+ "work": {
+  "title": "範例作品（中性虛構）",
+  "genre": "都市懸疑",
+  "platform": "範例平台"
+ },
+ "characters": [
+  {
+   "id": "C01",
+   "name": "主角甲",
+   "flaw": "多疑",
+   "promise_link": "承諾揭露真相"
+  }
+ ],
+ "timelines": {
+  "story_time": "第1日",
+  "narrative_time": "第1章"
+ },
+ "promises": [
+  {
+   "id": "P01",
+   "text": "三章內揭露第一個線索",
+   "status": "open"
+  }
+ ],
+ "foreshadowing": [
+  {
+   "id": "F01",
+   "planted": "第1章",
+   "payoff": "待回收"
+  }
+ ],
+ "provenance": {
+  "source": "example",
+  "note": "中性範例，非真實專案"
+ }
+}

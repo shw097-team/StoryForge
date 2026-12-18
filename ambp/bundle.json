@@ -1,0 +1,39 @@
+{
+ "schema_version": 1,
+ "mission_id": "storyforge-profile",
+ "revision": "2026.12.18-sf-profile-1",
+ "base_ref": "none",
+ "target_ref": "refs/heads/main",
+ "acceptance_ref": "openspec:storyforge-profile",
+ "scope_ref": "storyforge-profile/1",
+ "scope_state": "OPEN",
+ "files": [
+  {
+   "path": "packs/01-intent-outcomes.md",
+   "role": "pack01",
+   "sha256": "f3bd32da2b91f97516d364b377a42ceb6d6e341c0629871624aa1d097670bfab"
+  },
+  {
+   "path": "packs/02-domain-requirements.md",
+   "role": "pack02",
+   "sha256": "917025a280d4d84b5dd38ab8f9e25cf925f2c550f19a3e992f77e5a5fff9bbe6"
+  },
+  {
+   "path": "packs/03-architecture-contracts.md",
+   "role": "pack03",
+   "sha256": "6e27f4125edfee960a4dbc25ed5558d9717c87b086dace37b8d0ec2a2b99d2ad"
+  },
+  {
+   "path": "packs/04-implementation-verification.md",
+   "role": "pack04",
+   "sha256": "7e7526689f6d7278c41796754f25729cb81830341941f6256f1876b044c3b88c"
+  },
+  {
+   "path": "dag.tsv",
+   "role": "dag",
+   "sha256": "df3704a3d2b069a55a16ee8c2e31f94ada79a315c89b3856355bb19644848f42"
+  }
+ ],
+ "content_digest": "94834ef29ea244b5c6f202764b256117c43263c4def97760f7c2c4f50f7f6202",
+ "bundle_digest": "2eb5007e1480d2e7f3390edd2240f5d0614ef1ba06c58c318ff39f0aa0625d8b"
+}

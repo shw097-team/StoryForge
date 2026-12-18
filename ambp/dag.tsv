@@ -1,0 +1,8 @@
+task_id	depends_on	write_scope	expected
+T01		skills/	router+3聚焦skill
+T02		ambp/+plugin+docs	AMBP四PACK+雙manifest+README
+T03		profile/	PROFILE組裝+STACK清單
+T04	T01,T02,T03	bundle/	digest綁定bundle
+T05	T04	tests/	觸發測試+實跑樣例
+T06	T05	audit/	審查RCA修補回歸
+T07	T06	GitHub repo	公開上推+讀回驗證
